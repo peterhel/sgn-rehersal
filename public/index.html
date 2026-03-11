@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rehearsal App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Rehearsal Multi-track Player</h1>
+        
+        <section id="song-selection">
+            <h2>Select a Song</h2>
+            <ul id="song-list-items">
+                <!-- Songs will be added here dynamically -->
+            </ul>
+        </section>
+
+        <section id="player-controls" class="hidden">
+            <h2 id="current-song-title">Song Title</h2>
+            <div class="controls-bar">
+                <button id="play-pause">Play</button>
+                <input type="range" id="seek-bar" min="0" max="100" value="0" step="0.1">
+                <span id="time-display">0:00 / 0:00</span>
+            </div>
+
+            <div id="stems-container">
+                <!-- Stems will be added here dynamically -->
+            </div>
+        </section>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

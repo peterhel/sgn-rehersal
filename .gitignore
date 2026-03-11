@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Generated files during build
+public/songs.json
+public/audio/
+
+# Local configuration/logs
+npm-debug.log*
+.env

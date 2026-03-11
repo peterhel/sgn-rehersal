@@ -1,0 +1,157 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+h1, h2 {
+    color: #fff;
+}
+
+.hidden {
+    display: none;
+}
+
+#song-list-items {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+#song-list-items li {
+    background: #282828;
+    padding: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.2s, transform 0.1s;
+    border: 1px solid #333;
+}
+
+#song-list-items li:hover {
+    background: #383838;
+}
+
+#song-list-items li.selected {
+    background: #1db954;
+    color: white;
+    border-color: #1ed760;
+}
+
+#song-list-items li:active {
+    transform: scale(0.98);
+}
+
+.controls-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #222;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+#play-pause {
+    padding: 10px 20px;
+    background-color: #1db954;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#play-pause:hover {
+    background-color: #1ed760;
+}
+
+#seek-bar {
+    flex-grow: 1;
+}
+
+#stems-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.loading {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 2rem;
+    color: #888;
+}
+
+.stem-track {
+    display: grid;
+    grid-template-columns: 100px auto 1fr;
+    align-items: center;
+    gap: 1.5rem;
+    background: #1e1e1e;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+@media (max-width: 600px) {
+    .stem-track {
+        grid-template-columns: 1fr auto;
+    }
+    .stem-name {
+        grid-column: 1;
+    }
+    .stem-controls {
+        grid-column: 2;
+    }
+    .volume-slider {
+        grid-column: 1 / span 2;
+    }
+}
+
+.stem-name {
+    width: 100px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.stem-controls {
+    display: flex;
+    gap: 0.5rem;
+}
+
+button.mute, button.solo {
+    padding: 5px 15px;
+    border: 1px solid #444;
+    background: #282828;
+    color: #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button.mute.active {
+    background: #f44336;
+    color: white;
+    border-color: #f44336;
+}
+
+button.solo.active {
+    background: #ff9800;
+    color: white;
+    border-color: #ff9800;
+}
+
+.volume-slider {
+    flex-grow: 1;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "rehersal-web-app",
+  "version": "1.0.0",
+  "description": "Multi-track song rehearsal web application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node generate-songs-json.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
